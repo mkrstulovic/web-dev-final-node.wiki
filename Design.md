@@ -5,4 +5,4 @@ https://github.com/sk437/web-dev-final
 Please see the file below for a UML diagram of the database and data structure:
 
 
-[[https://github.com/mkrstulovic/web-dev-final-node/blob/main/img/MTGForumUML.png|alt=UML]]
+[[https://github.com/mkrstulovic/web-dev-final-node/blob/main/UML/MTGForumUML.png|alt=UML]]
